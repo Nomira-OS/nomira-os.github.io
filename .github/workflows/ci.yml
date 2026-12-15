@@ -10,4 +10,4 @@ permissions:
 
 jobs:
   checks:
-    uses: Nomira-OS/ci/.github/workflows/checks.yml@2487873ba9b68253e7565e479c2ae1fc8f2d1346 # main
+    uses: Nomira-OS/ci/.github/workflows/checks.yml@61f575dc81bb32650fd4a25afb012a0cc0a119be # main
